@@ -10,6 +10,9 @@ To make this project you need this list of components:
 - Buzzer
 - Battery Cell
 
+# Onshape Project
+[Link](https://cad.onshape.com/documents/9d17e835cde3f244cf04218e/w/3529be39fbcb12012739ba70/e/a0f952e1224f019f3628aae5?renderMode=0&uiState=6b24f769b2c82d236c16cdc6)
+
 ## Bill Of Materials
 | **Item** | **Price** | **Link** |
 | --- | --- | --- |

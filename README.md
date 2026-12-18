@@ -25,11 +25,11 @@ To make this project you need this list of components:
 # PCB, Schematic, and Zine
 
 ## [PCB](https://github.com/MustafaBioS/Tamagotchi/blob/main/hardware/Tamagotchi.kicad_pcb)
-<img width="1271" height="861" alt="image" src="https://github.com/user-attachments/assets/98ab3213-581c-455c-9663-170a18ea8930" />
-<img width="905" height="575" alt="image" src="https://github.com/user-attachments/assets/1ccabcf3-20b5-477b-9ee5-23a31744ea4b" />
+<img width="555" height="513" alt="image" src="https://github.com/user-attachments/assets/20570a2e-4543-49c1-adc0-174677f2463e" />
+<img width="560" height="513" alt="image" src="https://github.com/user-attachments/assets/f5524079-3ec1-46e2-a12e-53e58ac272c6" />
 
 ## [Schematic](https://github.com/MustafaBioS/Tamagotchi/blob/main/hardware/Tamagotchi.kicad_sch)
-<img width="1453" height="857" alt="image" src="https://github.com/user-attachments/assets/1d839e58-ee6a-470c-8bf1-889c1df4367d" />
+<img width="927" height="636" alt="image" src="https://github.com/user-attachments/assets/03154b59-e7ea-4a5a-8b59-851232ce44bc" />
 
 ## [Zine](https://github.com/MustafaBioS/Tamagotchi/blob/main/docs/Zine)
 <img width="420" height="595" alt="A5 - 2" src="https://github.com/user-attachments/assets/656fcfdd-8226-46b3-807a-3c4c24d7e1bd" />

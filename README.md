@@ -22,7 +22,7 @@ To make this project you need this list of components:
 | `Buzzer` | $1.35 | [Link](https://www.amazon.eg/Generic-Buzzer-12V/dp/B0CTR4D3D8/ref=sr_1_3_sspa?crid=2S8GPSAVCHADG&dib=eyJ2IjoiMSJ9.GwPYCF1zc17ac8eycWyPMEF3Un_ajQwD5sjKKLu3Am5CQ_gBVTRLajpZKlUfODKVrzJj-qYdCdOZINcWmIIolV8oO0tVfo4ANUjGOhx2_q5HPfY2N7lN685v210-g8KP_5NM1OBZcTP-6y2yspTxe-sFJzpGq7550vWisvKCDh7-TeZsugEpMwgjMkCbTam-QJ4zmBi72-zAb8_Z7tQ5mSVaw97bInUBGsXVPJMmgzVZuh1L8iQ1iUtfuBy4NIJEYeyx3en6uiDthCmkc6doR-LIl-9z8jh5FWLyZRhSG4I.6Cmt1wJeu-1gBT5GTEcEJgYaOfVTcyr6Ig_0SSJoygk&dib_tag=se&keywords=buzzer&qid=1781445439&sprefix=buzzer%2Caps%2C205&sr=8-3-spons&aref=AaGWQyJukU&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) |
 | `Battery` | $1.16 | [Link](https://www.amazon.eg/-/en/Camelion-Super-Heavy-Carbon-Batteries/dp/B0CXJGDGF4/ref=sr_1_4?crid=1UD0ST73WHL95&dib=eyJ2IjoiMSJ9.k6im0orxu-MB0ffgZeC9XmejlDjUzQD9mynMhOZhcJTmR7eVImN4Qt0d7G3nx06kf_CDwNei4m-hgi8Ad801SjkaWttEluOy_c_1Viy9o9acG8ucwB3qxelNl2EI9l2DwEy9-6lb93ziDz-83cUn_CB9vFG6Pbm2QG6zZAbE9pkreXjdOm1rbSYlAx_OVHDxmz2HjOcjY3EQrRK9GnCSz3e2AMlAbZx-Fu6OZhabNul-qm5Q72b-epEP-B0a0Yl8zfM5ftJtUIKEBzqwp7MB41Ziqri_dxKp3xsEqrHUJrs.4dIyCAQ33KMNbDifUoAFL55ZA1AELARmvQ9z91sg8F8&dib_tag=se&keywords=Battery+cell&qid=1781445589&sprefix=battery+cel%2Caps%2C179&sr=8-4) |
 
-# PCB, Schematic, and Zine
+# PCB, Schematic, and CAD
 
 ## [PCB](https://github.com/MustafaBioS/Tamagotchi/blob/main/hardware/Tamagotchi.kicad_pcb)
 <img width="555" height="513" alt="image" src="https://github.com/user-attachments/assets/20570a2e-4543-49c1-adc0-174677f2463e" />
@@ -31,5 +31,6 @@ To make this project you need this list of components:
 ## [Schematic](https://github.com/MustafaBioS/Tamagotchi/blob/main/hardware/Tamagotchi.kicad_sch)
 <img width="927" height="636" alt="image" src="https://github.com/user-attachments/assets/03154b59-e7ea-4a5a-8b59-851232ce44bc" />
 
-## [Zine](https://github.com/MustafaBioS/Tamagotchi/blob/main/docs/Zine)
-<img width="420" height="595" alt="A5 - 2" src="https://github.com/user-attachments/assets/656fcfdd-8226-46b3-807a-3c4c24d7e1bd" />
+## [CAD](https://github.com/MustafaBioS/Tamagotchi/blob/main/CAD/Tamagotchi.step)
+<img width="1100" height="851" alt="image" src="https://github.com/user-attachments/assets/1ef94f77-3a48-4490-8601-a7c3e8f72cd9" />
+
